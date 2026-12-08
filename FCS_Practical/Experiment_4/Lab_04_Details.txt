@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - LAB 04
+================================================================================
+
+EXPERIMENT NO.: 4
+TITLE         : Basic & User Status Commands in Linux
+
+AIM:
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+CONCEPT OVERVIEW:
+Verifying user accounts and group IDs (whoami, id), active logins and terminal devices (who, tty), system kernel/host metadata (uname, hostname), uptime, available RAM (free), date/calendar tools, command history, and manual pages.
+================================================================================

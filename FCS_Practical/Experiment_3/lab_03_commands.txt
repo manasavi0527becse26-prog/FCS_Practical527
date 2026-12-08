@@ -1,0 +1,11 @@
+# Lab 03: Directory-Oriented Commands
+
+pwd
+mkdir CS_Practicals
+mkdir -p -v CS_Practicals/Sem1/PartA CS_Practicals/Sem1/PartB
+cd CS_Practicals/Sem1
+pwd
+ls -l
+cd ../..
+rmdir -p -v CS_Practicals/Sem1/PartA
+rmdir -p -v CS_Practicals/Sem1/PartB

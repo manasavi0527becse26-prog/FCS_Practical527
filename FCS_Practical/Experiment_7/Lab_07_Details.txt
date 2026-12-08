@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - LAB 07
+================================================================================
+
+EXPERIMENT NO.: 7
+TITLE         : Version Control Concepts & Fundamental Git Commands
+
+AIM:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+CONCEPT OVERVIEW:
+Managing source code snapshots locally using Git initialization, user configuration, file staging (git add), committing changes (git commit), and reviewing revision logs (git status, git log).
+================================================================================

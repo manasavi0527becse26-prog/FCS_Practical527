@@ -1,0 +1,11 @@
+# Lab 08: CLI Navigation, File Viewing & Help
+
+mkdir file_ops_lab
+cd file_ops_lab
+seq 1 20 > items.txt
+head -n 5 items.txt
+tail -n 5 items.txt
+wc items.txt
+wc -l items.txt
+mv --help
+man head

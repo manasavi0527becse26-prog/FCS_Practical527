@@ -1,0 +1,18 @@
+# Lab 02: Basic Linux OS Commands
+
+ls -l
+ls -la
+mkdir test_folder
+cd test_folder
+cat > record.txt
+# (type content, press Ctrl+D)
+cat record.txt
+cat -n record.txt
+less record.txt
+cp record.txt record_copy.txt
+mv record_copy.txt final_record.txt
+rm final_record.txt record.txt
+cd ..
+rmdir test_folder
+whereis gcc
+whatis mv

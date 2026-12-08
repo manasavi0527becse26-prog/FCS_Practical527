@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - LAB 12
+================================================================================
+
+EXPERIMENT NO.: 12
+TITLE         : Understanding Virtualization through Guest Virtual Machine Setup
+
+AIM:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+CONCEPT OVERVIEW:
+Exploring Type-2 hypervisor virtualization (Oracle VirtualBox), configuring guest CPU, RAM, and virtual storage, and verifying virtualized hardware inside the guest Linux OS.
+================================================================================

@@ -1,0 +1,16 @@
+# Lab 04: Basic and User Status Commands
+
+whoami
+id
+who
+tty
+hostname
+uname -a
+uptime
+date
+cal
+free -h
+history 15
+man uname
+help cd
+clear

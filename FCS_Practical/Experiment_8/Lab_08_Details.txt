@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - LAB 08
+================================================================================
+
+EXPERIMENT NO.: 8
+TITLE         : Linux Command-Line File Inspection, Word Count & Help Utilities
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+CONCEPT OVERVIEW:
+Inspecting partial file contents and line/word/byte metrics using head, tail, and wc, and viewing command documentation directly from the terminal with --help and man.
+================================================================================

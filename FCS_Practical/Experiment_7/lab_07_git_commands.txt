@@ -1,0 +1,13 @@
+# Lab 07: Fundamental Git Operations
+
+mkdir fcs_git_practice
+cd fcs_git_practice
+git init
+git config user.name "User Name"
+git config user.email "user@example.com"
+echo "# Fundamentals of Computer Science" > README.md
+git status
+git add README.md
+git commit -m "Initial commit: add README"
+git log
+git log --oneline

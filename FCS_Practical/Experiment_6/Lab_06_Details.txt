@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - LAB 06
+================================================================================
+
+EXPERIMENT NO.: 6
+TITLE         : Linux Memory Monitoring Commands & Dynamic Allocation System Calls (malloc, sbrk)
+
+AIM:
+Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
+
+CONCEPT OVERVIEW:
+Inspecting system memory and virtual memory statistics with free and vmstat, and analyzing process heap expansion using sbrk() alongside dynamic allocation/deallocation via malloc() and free().
+================================================================================
